@@ -3,3 +3,4 @@ I am learning Git and Github.
 My goal is to become a Python developer.
 I am currently learning Python.
 I am also learning Git and Github as an Open Source Software.
+I am learning how to use Git branches
